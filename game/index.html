@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinderwing Canyon Run — a sunset flight game</title>
+<meta name="description" content="Pilot the little red Cinderwing through glowing rings over a canyon island, watch fuel and hull, then bring her home to the runway.">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"><div id="sun"></div></div>
+<canvas id="gl" aria-label="Cinderwing Canyon Run flight view"></canvas>
+<canvas id="hud" aria-label="Flight instruments and heads-up display"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
